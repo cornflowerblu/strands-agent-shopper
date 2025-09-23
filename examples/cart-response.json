@@ -1,0 +1,258 @@
+{
+    "data": {
+        "cartV2": {
+            "id": "HEB24280382465",
+            "currentTime": "2025-09-22T15:54:53-05:00",
+            "paymentGroups": [
+                {
+                    "paymentGroupId": "pg24327003826",
+                    "paymentMethod": "creditCard",
+                    "amount": {
+                        "amount": 11.36,
+                        "formattedAmount": "$11.36",
+                        "__typename": "DisplayPrice"
+                    },
+                    "remainingBalance": null,
+                    "paymentAlias": "7c334963-d64b-4f1a-a160-a118817de151",
+                    "balanceLastUpdated": null,
+                    "__typename": "PaymentGroup"
+                }
+            ],
+            "fees": [],
+            "orderNote": null,
+            "gratuity": null,
+            "price": {
+                "total": {
+                    "displayName": null,
+                    "formattedAmount": "$11.36",
+                    "__typename": "DisplayPrice",
+                    "amount": 11.36
+                },
+                "subtotal": {
+                    "displayName": null,
+                    "formattedAmount": "$10.49",
+                    "__typename": "DisplayPrice",
+                    "amount": 10.49
+                },
+                "savings": [],
+                "totalDiscounts": {
+                    "formattedAmount": "$0.00",
+                    "__typename": "DisplayPrice",
+                    "amount": 0
+                },
+                "ebtSnapSubtotal": null,
+                "nonEbtSnapItemSubtotal": null,
+                "ebtSurcharge": null,
+                "totalOnGiftCards": null,
+                "tax": {
+                    "formattedAmount": "$0.87",
+                    "__typename": "DisplayPrice"
+                },
+                "__typename": "CartPrice"
+            },
+            "__typename": "Cart",
+            "items": [
+                {
+                    "id": "ci78239001395",
+                    "itemNote": null,
+                    "quantity": 1,
+                    "estimatedWeight": null,
+                    "allowSubstitution": true,
+                    "purchasePreference": null,
+                    "itemPrice": {
+                        "isOnSale": false,
+                        "isPriceCut": null,
+                        "isDiscounted": false,
+                        "adjustments": [],
+                        "listPrice": {
+                            "formattedAmount": "$10.49",
+                            "unit": "each",
+                            "__typename": "DisplayPrice",
+                            "amount": 10.49
+                        },
+                        "adjustedTotal": {
+                            "formattedAmount": "$10.49",
+                            "__typename": "DisplayPrice"
+                        },
+                        "rawTotal": {
+                            "formattedAmount": "$10.49",
+                            "__typename": "DisplayPrice"
+                        },
+                        "__typename": "ItemPrice",
+                        "discountAmount": {
+                            "amount": 0,
+                            "__typename": "DisplayPrice"
+                        }
+                    },
+                    "product": {
+                        "id": "11421025",
+                        "storeId": 477,
+                        "shoppingContext": "CURBSIDE_PICKUP",
+                        "bestAvailable": false,
+                        "isEbtSnapProduct": true,
+                        "thumbnailImageUrl": "https://images.heb.com/is/image/HEBGrocery/prd-thumbnail/011421025.jpg",
+                        "decodedDisplayName": "H-E-B Fish Market Grilled Shrimp Cocktail & Blackened Sauce",
+                        "displayName": "H-E-B Fish Market Grilled Shrimp Cocktail & Blackened Sauce",
+                        "fullDisplayName": "H-E-B Fish Market Grilled Shrimp Cocktail & Blackened Sauce",
+                        "pricedByWeight": false,
+                        "inStock": true,
+                        "onAd": false,
+                        "productCategory": {
+                            "id": "490023",
+                            "name": "Meat & seafood",
+                            "__typename": "ProductCategory"
+                        },
+                        "productImageUrls": [
+                            {
+                                "url": "https://images.heb.com/is/image/HEBGrocery/prd-small/011421025.jpg",
+                                "size": "SMALL",
+                                "__typename": "Image"
+                            },
+                            {
+                                "url": "https://images.heb.com/is/image/HEBGrocery/prd-medium/011421025.jpg",
+                                "size": "MEDIUM",
+                                "__typename": "Image"
+                            }
+                        ],
+                        "productPageURL": "/product-detail/h-e-b-fish-market-grilled-shrimp-cocktail-blackened-sauce/11421025",
+                        "maximumOrderQuantity": 99,
+                        "minimumOrderQuantity": 1,
+                        "__typename": "Product",
+                        "inAssortment": true,
+                        "inventory": {
+                            "inventoryState": "IN_STOCK",
+                            "__typename": "Inventory"
+                        },
+                        "SKUs": [
+                            {
+                                "id": "22555800000",
+                                "customerFriendlySize": "12 oz",
+                                "weightSelectionIncrements": [],
+                                "productAvailability": [
+                                    "IN_STORE",
+                                    "CURBSIDE_PICKUP",
+                                    "CURBSIDE_DELIVERY"
+                                ],
+                                "contextPrices": [
+                                    {
+                                        "context": "ONLINE",
+                                        "isOnSale": false,
+                                        "isPriceCut": false,
+                                        "priceType": "EACH",
+                                        "listPrice": {
+                                            "unit": "each",
+                                            "formattedAmount": "$9.99",
+                                            "amount": 9.99,
+                                            "__typename": "DisplayPrice"
+                                        },
+                                        "salePrice": {
+                                            "unit": "each",
+                                            "formattedAmount": "$9.99",
+                                            "amount": 9.99,
+                                            "__typename": "DisplayPrice"
+                                        },
+                                        "unitListPrice": {
+                                            "unit": "oz",
+                                            "formattedAmount": "$1.25",
+                                            "amount": 1.25,
+                                            "__typename": "DisplayPrice"
+                                        },
+                                        "unitSalePrice": {
+                                            "unit": "oz",
+                                            "formattedAmount": "$1.25",
+                                            "amount": 1.25,
+                                            "__typename": "DisplayPrice"
+                                        },
+                                        "__typename": "ItemPrice"
+                                    },
+                                    {
+                                        "context": "CURBSIDE",
+                                        "isOnSale": false,
+                                        "isPriceCut": false,
+                                        "priceType": "EACH",
+                                        "listPrice": {
+                                            "unit": "each",
+                                            "formattedAmount": "$10.49",
+                                            "amount": 10.49,
+                                            "__typename": "DisplayPrice"
+                                        },
+                                        "salePrice": {
+                                            "unit": "each",
+                                            "formattedAmount": "$10.49",
+                                            "amount": 10.49,
+                                            "__typename": "DisplayPrice"
+                                        },
+                                        "unitListPrice": {
+                                            "unit": "oz",
+                                            "formattedAmount": "$1.31",
+                                            "amount": 1.31,
+                                            "__typename": "DisplayPrice"
+                                        },
+                                        "unitSalePrice": {
+                                            "unit": "oz",
+                                            "formattedAmount": "$1.31",
+                                            "amount": 1.31,
+                                            "__typename": "DisplayPrice"
+                                        },
+                                        "__typename": "ItemPrice"
+                                    }
+                                ],
+                                "__typename": "SKU"
+                            }
+                        ],
+                        "brand": {
+                            "isOwnBrand": true,
+                            "name": "H-E-B",
+                            "__typename": "Brand"
+                        },
+                        "fullCategoryHierarchy": "Meat & seafood/Seafood/Shrimp & shellfish",
+                        "showCouponFlag": false,
+                        "productPlacementContext": null,
+                        "pastPurchaseInfo": null
+                    },
+                    "sku": {
+                        "id": "22555800000",
+                        "customerFriendlySize": "12 oz",
+                        "weightSelectionIncrements": [],
+                        "__typename": "SKU"
+                    },
+                    "__typename": "CartItem",
+                    "coupons": [],
+                    "backupSubstitution": null
+                }
+            ],
+            "itemCount": {
+                "total": 1,
+                "__typename": "CartItemCount"
+            },
+            "ageVerificationRequired": false,
+            "containsAlcohol": false,
+            "contactInfo": {
+                "address1": null,
+                "address2": null,
+                "city": null,
+                "nickname": null,
+                "postalCode": null,
+                "state": null,
+                "allowAlcoholDelivery": "true",
+                "__typename": "ContactInfo"
+            },
+            "fulfillment": {
+                "curbsideFulfillmentMode": "pickup",
+                "orderContext": "curbside",
+                "store": {
+                    "id": "477",
+                    "name": "Buda H-E-B",
+                    "address1": "15300 S IH-35",
+                    "city": "BUDA",
+                    "state": "TX",
+                    "postalCode": "78610-9703",
+                    "__typename": "CurbsideStore",
+                    "isEbtSnapEligible": true
+                },
+                "__typename": "PickupCartFulfillment"
+            },
+            "timeslot": null
+        }
+    }
+}

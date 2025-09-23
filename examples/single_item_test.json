@@ -1,0 +1,42 @@
+{
+  "plan_version": "1.0",
+  "merchant": "HEB",
+  "fulfillment": {
+    "type": "curbside_or_delivery",
+    "store_selection": "auto",
+    "zip_fallback": "78701"
+  },
+  "preferences": {
+    "prefer_store_brands": true,
+    "budget_mode": "good_value_not_ultra_premium",
+    "require_human_approval_before_checkout": true,
+    "units": "US",
+    "notes": []
+  },
+  "substitutions_policy": {
+    "allow_brand_subs": true,
+    "allow_size_subs_within_percent": 25,
+    "must_confirm_alcohol_or_age_restricted": true,
+    "must_confirm_price_delta_percent": 15,
+    "always_ask_for": []
+  },
+  "items": [
+    {
+      "category": "Produce",
+      "name": "English cucumbers",
+      "query": "english cucumber",
+      "target_size": "1 cucumber",
+      "quantity": 1,
+      "notes": "Fresh, firm cucumber",
+      "acceptable_subs": ["regular cucumber", "persian cucumber"],
+      "optional": false,
+      "require_confirm": false,
+      "in_store_preference": false
+    }
+  ],
+  "recipes_map": null,
+  "post_processing": {
+    "human_checkpoints": ["final_review"],
+    "artifacts": ["csv_export", "product_links"]
+  }
+}

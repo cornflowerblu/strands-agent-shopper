@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "HEB Shopping Agent Test",
+  "version": "1.0",
+  "description": "Test HEB cart functionality and shopping agent features",
+  
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  
+  "host_permissions": [
+    "https://www.heb.com/*",
+    "https://*.heb.com/*"
+  ],
+  
+  "content_scripts": [
+    {
+      "matches": ["https://www.heb.com/*", "https://*.heb.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "HEB Shopping Agent"
+  },
+  
+  "background": {
+    "service_worker": "background.js"
+  },
+  
+  "web_accessible_resources": [
+    {
+      "resources": ["injected.js"],
+      "matches": ["https://www.heb.com/*"]
+    }
+  ]
+}

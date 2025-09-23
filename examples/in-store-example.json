@@ -1,0 +1,91 @@
+{
+  "plan_version": "1.0",
+  "merchant": "HEB",
+  "fulfillment": {
+    "type": "curbside_or_delivery",
+    "store_selection": "ask_user_first",
+    "zip_fallback": "78701"
+  },
+  "preferences": {
+    "prefer_store_brands": true,
+    "budget_mode": "good_value_not_ultra_premium",
+    "require_human_approval_before_checkout": true,
+    "units": "US",
+    "notes": [
+      "Some items I prefer to shop for in-store for freshness and quality"
+    ]
+  },
+  "substitutions_policy": {
+    "allow_brand_subs": true,
+    "allow_size_subs_within_percent": 25,
+    "must_confirm_alcohol_or_age_restricted": true,
+    "must_confirm_price_delta_percent": 15,
+    "always_ask_for": []
+  },
+  "items": [
+    {
+      "category": "produce",
+      "name": "Bananas",
+      "query": "bananas",
+      "target_size": "bunch",
+      "quantity": 1,
+      "notes": "Online ordering is fine for bananas"
+    },
+    {
+      "category": "meat",
+      "name": "Ribeye Steaks",
+      "query": "ribeye steak",
+      "target_size": "2 steaks (~12 oz each)",
+      "quantity": 2,
+      "notes": "Want to see marbling and thickness in person",
+      "in_store_preference": true
+    },
+    {
+      "category": "deli",
+      "name": "Sliced Prosciutto",
+      "query": "prosciutto sliced thin",
+      "target_size": "0.25 lb",
+      "quantity": 1,
+      "notes": "Need paper-thin slicing from deli counter",
+      "in_store_preference": true
+    },
+    {
+      "category": "seafood",
+      "name": "Fresh Salmon",
+      "query": "atlantic salmon fillet",
+      "target_size": "1 lb",
+      "quantity": 1,
+      "notes": "Want to check freshness and ask for skin-on",
+      "in_store_preference": true
+    },
+    {
+      "category": "bakery",
+      "name": "Fresh Bread",
+      "query": "sourdough bread loaf",
+      "target_size": "1 loaf",
+      "quantity": 1,
+      "notes": "Want to check if still warm from bakery",
+      "in_store_preference": true
+    },
+    {
+      "category": "pantry",
+      "name": "Olive Oil",
+      "query": "extra virgin olive oil 500ml",
+      "target_size": "500ml",
+      "quantity": 1,
+      "notes": "Online ordering is fine for shelf-stable items"
+    }
+  ],
+  "post_processing": {
+    "human_checkpoints": [
+      "Review in-store shopping list by department",
+      "Confirm online cart items",
+      "Cart review before checkout"
+    ],
+    "artifacts": [
+      "csv_line_items",
+      "in_store_shopping_list",
+      "price_summary"
+    ]
+  }
+}

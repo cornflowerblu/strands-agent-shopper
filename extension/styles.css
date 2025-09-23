@@ -1,0 +1,241 @@
+/**
+ * HEB Shopping Agent - Content Script Styles
+ * 
+ * Styles for UI elements injected into HEB.com pages.
+ */
+
+/* Agent Panel Styles */
+#heb-agent-panel {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  line-height: 1.4 !important;
+}
+
+#heb-agent-panel .agent-header {
+  background: #e31837 !important;
+  color: white !important;
+  padding: 15px !important;
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  border-radius: 8px 8px 0 0 !important;
+}
+
+#heb-agent-panel .agent-header h3 {
+  margin: 0 !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+}
+
+#heb-agent-panel .agent-header button {
+  background: none !important;
+  border: none !important;
+  color: white !important;
+  font-size: 20px !important;
+  cursor: pointer !important;
+  padding: 0 !important;
+  width: 24px !important;
+  height: 24px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+#heb-agent-panel .agent-content {
+  padding: 20px !important;
+}
+
+#heb-agent-panel .agent-section {
+  margin-bottom: 20px !important;
+}
+
+#heb-agent-panel .agent-section:last-child {
+  margin-bottom: 0 !important;
+}
+
+#heb-agent-panel .agent-section h4 {
+  margin: 0 0 10px 0 !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  color: #333 !important;
+}
+
+#heb-agent-panel button {
+  background: #e31837 !important;
+  color: white !important;
+  border: none !important;
+  padding: 8px 16px !important;
+  border-radius: 4px !important;
+  cursor: pointer !important;
+  font-size: 13px !important;
+  margin-right: 8px !important;
+  margin-bottom: 8px !important;
+  transition: background-color 0.2s !important;
+}
+
+#heb-agent-panel button:hover {
+  background: #c41230 !important;
+}
+
+#heb-agent-panel #page-info,
+#heb-agent-panel #ai-status {
+  font-size: 13px !important;
+  color: #666 !important;
+  line-height: 1.4 !important;
+}
+
+#heb-agent-panel #ai-status {
+  color: #28a745 !important;
+  font-weight: 500 !important;
+}
+
+/* Floating Button Animation */
+#heb-agent-button {
+  animation: hebAgentPulse 2s infinite !important;
+}
+
+@keyframes hebAgentPulse {
+  0% { box-shadow: 0 4px 12px rgba(227, 24, 55, 0.3); }
+  50% { box-shadow: 0 4px 20px rgba(227, 24, 55, 0.6); }
+  100% { box-shadow: 0 4px 12px rgba(227, 24, 55, 0.3); }
+}
+
+/* Enhanced Search Results */
+.heb-agent-enhanced {
+  border: 2px solid #e31837 !important;
+  border-radius: 8px !important;
+  position: relative !important;
+}
+
+.heb-agent-enhanced::before {
+  content: "🤖 AI Enhanced" !important;
+  position: absolute !important;
+  top: -10px !important;
+  left: 10px !important;
+  background: #e31837 !important;
+  color: white !important;
+  padding: 2px 8px !important;
+  border-radius: 4px !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+}
+
+/* Product Enhancement Badges */
+.heb-agent-badge {
+  display: inline-block !important;
+  background: #28a745 !important;
+  color: white !important;
+  padding: 2px 6px !important;
+  border-radius: 3px !important;
+  font-size: 10px !important;
+  font-weight: 600 !important;
+  margin-left: 5px !important;
+}
+
+.heb-agent-badge.preference-match {
+  background: #17a2b8 !important;
+}
+
+.heb-agent-badge.confirmation-required {
+  background: #ffc107 !important;
+  color: #212529 !important;
+}
+
+/* Loading States */
+.heb-agent-loading {
+  opacity: 0.6 !important;
+  pointer-events: none !important;
+  position: relative !important;
+}
+
+.heb-agent-loading::after {
+  content: "" !important;
+  position: absolute !important;
+  top: 50% !important;
+  left: 50% !important;
+  width: 20px !important;
+  height: 20px !important;
+  margin: -10px 0 0 -10px !important;
+  border: 2px solid #e31837 !important;
+  border-top: 2px solid transparent !important;
+  border-radius: 50% !important;
+  animation: hebAgentSpin 1s linear infinite !important;
+}
+
+@keyframes hebAgentSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Notification Styles */
+.heb-agent-notification {
+  position: fixed !important;
+  top: 20px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  background: #28a745 !important;
+  color: white !important;
+  padding: 12px 20px !important;
+  border-radius: 6px !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2) !important;
+  z-index: 10002 !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  font-size: 14px !important;
+  animation: hebAgentSlideDown 0.3s ease-out !important;
+}
+
+.heb-agent-notification.error {
+  background: #dc3545 !important;
+}
+
+.heb-agent-notification.warning {
+  background: #ffc107 !important;
+  color: #212529 !important;
+}
+
+@keyframes hebAgentSlideDown {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideOut {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  #heb-agent-panel {
+    width: calc(100vw - 40px) !important;
+    right: 20px !important;
+    left: 20px !important;
+  }
+  
+  #heb-agent-button {
+    width: 40px !important;
+    height: 40px !important;
+    font-size: 20px !important;
+  }
+}

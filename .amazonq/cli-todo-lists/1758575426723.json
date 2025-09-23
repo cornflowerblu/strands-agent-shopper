@@ -1,0 +1,72 @@
+{
+  "tasks": [
+    {
+      "task_description": "Add .gitignore file to exclude cache and build artifacts",
+      "completed": true
+    },
+    {
+      "task_description": "Add project documentation (ROADMAP.md, MINIMAL_TEST_PLAN.md)",
+      "completed": true
+    },
+    {
+      "task_description": "Update README.md with hybrid architecture and browser extension details",
+      "completed": true
+    },
+    {
+      "task_description": "Improve GraphQL client with better headers and gzip handling",
+      "completed": true
+    },
+    {
+      "task_description": "Add browser extension for real-browser cart operations",
+      "completed": true
+    },
+    {
+      "task_description": "Add development scripts for testing and debugging",
+      "completed": true
+    },
+    { "task_description": "Add comprehensive test suite", "completed": true },
+    {
+      "task_description": "Remove obsolete files (example_usage.py, test_models.py)",
+      "completed": true
+    },
+    { "task_description": "Clean up Python cache files", "completed": true }
+  ],
+  "description": "Break up large changeset into logical conventional commits for HEB Shopping Agent",
+  "context": [
+    "Added .gitignore file to exclude Python cache files and build artifacts",
+    "Cleaned up Python cache files that were untracked",
+    "Removed obsolete example_usage.py and test_models.py files",
+    "Improved GraphQL client with better headers, gzip handling, and error handling",
+    "Added complete browser extension for real-browser cart operations",
+    "Added comprehensive development scripts for testing, debugging, and development workflow",
+    "Added comprehensive test suite with Playwright integration, cart tests, and model validation",
+    "Added project documentation including roadmap and test plan",
+    "Updated README with comprehensive hybrid architecture documentation"
+  ],
+  "modified_files": [
+    "heb_shopping_agent/graphql_client.py",
+    "heb_shopping_agent/graphql_client.py",
+    "heb_extension/",
+    "heb_shopping_agent/graphql_client.py",
+    "heb_extension/",
+    "scripts/",
+    "heb_shopping_agent/graphql_client.py",
+    "heb_extension/",
+    "scripts/",
+    "heb_shopping_agent/tests/",
+    "heb_shopping_agent/graphql_client.py",
+    "heb_extension/",
+    "scripts/",
+    "heb_shopping_agent/tests/",
+    "ROADMAP.md",
+    "MINIMAL_TEST_PLAN.md",
+    "heb_shopping_agent/graphql_client.py",
+    "heb_extension/",
+    "scripts/",
+    "heb_shopping_agent/tests/",
+    "ROADMAP.md",
+    "MINIMAL_TEST_PLAN.md",
+    "README.md"
+  ],
+  "id": "1758575426723"
+}

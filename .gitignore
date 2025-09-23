@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg-info/
+*.eggs/
+dist/
+build/
+.env
+.venv
+venv/
+ENV/
+.envrc
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# VS Code
+.vscode/
+.history/
+
+# macOS
+.DS_Store
+
+# Node.js / JS
+node_modules/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Extension build
+extension/dist/
+extension/node_modules/
+heb_extension/dist/
+heb_extension/node_modules/
+
+# Misc
+*.sqlite3
+*.db
+*.bak
+*.swp
+*.swo
+*.tmp
+*.orig
+*.rej
+
+# Test outputs
+*.coverage
+htmlcov/
+.coverage
+.pytest_cache/
+
+# System
+Thumbs.db
+Desktop.ini
+
+# IDE
+.idea/
+*.iml
+
+# Scripts
+scripts/dist/
+scripts/node_modules/
+
+# Examples
+examples/*.csv
+examples/*.xlsx
+examples/*.tmp
+examples/*.bak
+
+# Others
+*.lock
+*.pid
+*.seed
+
+# Ignore secrets
+secrets.env
+
+# Ignore local files
+local.env
+local.settings.json

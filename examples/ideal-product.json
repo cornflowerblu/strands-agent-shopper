@@ -1,0 +1,235 @@
+{
+  "product": {
+    "id": "1196328",
+    "storeId": 477,
+    "shoppingContext": null,
+    "fullDisplayName": "H-E-B Fresh Cut Seedless Watermelon - Large",
+    "productDescription": "Pre-cut into chunks and ready to eat, this fresh seedless watermelon is a juicy-sweet treat any time of year. Packaged in a large resealable bowl, it's a convenient option when you want to skip the slicing and dicing. Take it along to a picnic or enjoy some all week long.\u003cbr\u003e\u003cbr\u003e\u0026bull; Large bowl of fresh watermelon chunks\u003cbr\u003e\u0026bull; Pre-cut and ready to enjoy\u003cbr\u003e\u0026bull; Seedless\u003cbr\u003e\u0026bull; Juicy sweet taste\u003cbr\u003e\u0026bull; Resealable container\u003cbr\u003e\u0026bull; Convenient fruit option",
+    "productPageURL": "https://www.heb.com/product-detail/h-e-b-fresh-cut-seedless-watermelon-large/1196328",
+    "maximumOrderQuantity": 20,
+    "onAd": false,
+    "isNew": false,
+    "pastPurchaseInfo": null
+  },
+  "coupons": [],
+  "carouselImageUrls": [
+    "https://images.heb.com/is/image/HEBGrocery/001196328-1",
+    "https://images.heb.com/is/image/HEBGrocery/001196328-2"
+  ],
+  "bestAvailable": false,
+  "inAssortment": true,
+  "inventory": {
+    "inventoryState": "IN_STOCK",
+    "__typename": "Inventory"
+  },
+  "SKUs": [
+    {
+      "id": "23601800000",
+      "weightSelectionIncrements": [],
+      "contextPrices": [
+        {
+          "context": "ONLINE",
+          "isOnSale": false,
+          "isPriceCut": false,
+          "priceType": "EACH_WEIGHT",
+          "listPrice": {
+            "unit": "each",
+            "formattedAmount": "$5.06",
+            "amount": 5.06,
+            "__typename": "DisplayPrice"
+          },
+          "salePrice": {
+            "unit": "each",
+            "formattedAmount": "$5.06",
+            "amount": 5.06,
+            "__typename": "DisplayPrice"
+          },
+          "unitListPrice": {
+            "unit": "lb",
+            "formattedAmount": "$3.75",
+            "amount": 3.75,
+            "__typename": "DisplayPrice"
+          },
+          "unitSalePrice": {
+            "unit": "lb",
+            "formattedAmount": "$3.75",
+            "amount": 3.75,
+            "__typename": "DisplayPrice"
+          },
+          "__typename": "ItemPrice"
+        },
+        {
+          "context": "CURBSIDE",
+          "isOnSale": false,
+          "isPriceCut": false,
+          "priceType": "EACH_WEIGHT",
+          "listPrice": {
+            "unit": "each",
+            "formattedAmount": "$5.32",
+            "amount": 5.32,
+            "__typename": "DisplayPrice"
+          },
+          "salePrice": {
+            "unit": "each",
+            "formattedAmount": "$5.32",
+            "amount": 5.32,
+            "__typename": "DisplayPrice"
+          },
+          "unitListPrice": {
+            "unit": "lb",
+            "formattedAmount": "$3.94",
+            "amount": 3.94,
+            "__typename": "DisplayPrice"
+          },
+          "unitSalePrice": {
+            "unit": "lb",
+            "formattedAmount": "$3.94",
+            "amount": 3.94,
+            "__typename": "DisplayPrice"
+          },
+          "__typename": "ItemPrice"
+        }
+      ],
+      "productAvailability": [
+        "IN_STORE",
+        "CURBSIDE_DELIVERY",
+        "CURBSIDE_PICKUP"
+      ],
+      "twelveDigitUPC": "236018000002",
+      "customerFriendlySize": "Avg. 1.35 lbs",
+      "__typename": "SKU"
+    }
+  ],
+  "similarProducts": [
+    {
+      "id": "320934",
+      "storeId": 477,
+      "shoppingContext": null,
+      "displayName": "Fresh Seedless Watermelon",
+      "decodedDisplayName": "Fresh Seedless Watermelon",
+      "fullDisplayName": "Fresh Seedless Watermelon",
+      "fullCategoryHierarchy": "Fruit \u0026 vegetables/Fruit/Melons",
+      "minimumOrderQuantity": 1,
+      "maximumOrderQuantity": 20,
+      "bestAvailable": false,
+      "onAd": false,
+      "isNew": false,
+      "pricedByWeight": false,
+      "showCouponFlag": false,
+      "inAssortment": true,
+      "productLocation": {
+        "location": "In Produce on the Front Wall",
+        "__typename": "ProductLocation"
+      },
+      "pastPurchaseInfo": null,
+      "purchasePreferenceList": null,
+      "inventory": {
+        "inventoryState": "IN_STOCK",
+        "__typename": "Inventory"
+      },
+      "brand": {
+        "name": "Fresh",
+        "isOwnBrand": false,
+        "__typename": "Brand"
+      },
+      "productCategory": {
+        "id": "490020",
+        "name": "Fruit \u0026 vegetables",
+        "__typename": "ProductCategory"
+      },
+      "productImageUrls": [
+        {
+          "url": "https://images.heb.com/is/image/HEBGrocery/prd-small/000320934.jpg",
+          "size": "SMALL",
+          "__typename": "Image"
+        },
+        {
+          "url": "https://images.heb.com/is/image/HEBGrocery/prd-medium/000320934.jpg",
+          "size": "MEDIUM",
+          "__typename": "Image"
+        }
+      ],
+      "productPageURL": "https://www.heb.com/product-detail/fresh-seedless-watermelon/320934",
+      "SKUs": [
+        {
+          "id": "4032",
+          "weightSelectionIncrements": [],
+          "contextPrices": [
+            {
+              "context": "ONLINE",
+              "isOnSale": true,
+              "isPriceCut": false,
+              "priceType": "EACH",
+              "listPrice": {
+                "unit": "each",
+                "formattedAmount": "$5.58",
+                "amount": 5.58,
+                "__typename": "DisplayPrice"
+              },
+              "salePrice": {
+                "unit": "each",
+                "formattedAmount": "$3.97",
+                "amount": 3.97,
+                "__typename": "DisplayPrice"
+              },
+              "unitListPrice": {
+                "unit": "each",
+                "formattedAmount": "$5.58",
+                "amount": 5.58,
+                "__typename": "DisplayPrice"
+              },
+              "unitSalePrice": {
+                "unit": "each",
+                "formattedAmount": "$3.97",
+                "amount": 3.97,
+                "__typename": "DisplayPrice"
+              },
+              "__typename": "ItemPrice"
+            },
+            {
+              "context": "CURBSIDE",
+              "isOnSale": true,
+              "isPriceCut": false,
+              "priceType": "EACH",
+              "listPrice": {
+                "unit": "each",
+                "formattedAmount": "$5.86",
+                "amount": 5.86,
+                "__typename": "DisplayPrice"
+              },
+              "salePrice": {
+                "unit": "each",
+                "formattedAmount": "$4.17",
+                "amount": 4.17,
+                "__typename": "DisplayPrice"
+              },
+              "unitListPrice": {
+                "unit": "each",
+                "formattedAmount": "$5.86",
+                "amount": 5.86,
+                "__typename": "DisplayPrice"
+              },
+              "unitSalePrice": {
+                "unit": "each",
+                "formattedAmount": "$4.17",
+                "amount": 4.17,
+                "__typename": "DisplayPrice"
+              },
+              "__typename": "ItemPrice"
+            }
+          ],
+          "productAvailability": [
+            "IN_STORE",
+            "CURBSIDE_DELIVERY",
+            "CURBSIDE_PICKUP"
+          ],
+          "customerFriendlySize": "Each",
+          "__typename": "SKU"
+        }
+      ],
+      "productPlacementContext": null,
+      "analyticsProductProperties": null,
+      "__typename": "Product"
+    }
+  ]
+}

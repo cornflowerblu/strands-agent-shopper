@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "HEB Shopping Agent",
+  "version": "1.0.0",
+  "description": "AI-powered grocery shopping assistant for HEB.com",
+  
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  
+  "host_permissions": [
+    "https://www.heb.com/*",
+    "http://localhost:8000/*"
+  ],
+  
+  "background": {
+    "service_worker": "background.js"
+  },
+  
+  "content_scripts": [
+    {
+      "matches": ["https://www.heb.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end",
+      "all_frames": false
+    }
+  ],
+  
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "HEB Shopping Agent"
+  },
+  
+  "icons": {}
+}

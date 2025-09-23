@@ -1,0 +1,541 @@
+{
+  "props": {
+    "pageProps": {
+      "product": {
+        "id": "1196328",
+        "storeId": 477,
+        "shoppingContext": null,
+        "fullDisplayName": "H-E-B Fresh Cut Seedless Watermelon - Large",
+        "productDescription": "Pre-cut into chunks and ready to eat, this fresh seedless watermelon is a juicy-sweet treat any time of year. Packaged in a large resealable bowl, it's a convenient option when you want to skip the slicing and dicing. Take it along to a picnic or enjoy some all week long.\u003cbr\u003e\u003cbr\u003e\u0026bull; Large bowl of fresh watermelon chunks\u003cbr\u003e\u0026bull; Pre-cut and ready to enjoy\u003cbr\u003e\u0026bull; Seedless\u003cbr\u003e\u0026bull; Juicy sweet taste\u003cbr\u003e\u0026bull; Resealable container\u003cbr\u003e\u0026bull; Convenient fruit option",
+        "productPageURL": "https://www.heb.com/product-detail/h-e-b-fresh-cut-seedless-watermelon-large/1196328",
+        "maximumOrderQuantity": 20,
+        "onAd": false,
+        "isNew": false,
+        "pastPurchaseInfo": null,
+        "brand": {
+          "name": "H-E-B",
+          "isOwnBrand": true,
+          "__typename": "Brand"
+        },
+        "breadcrumbs": [
+          {
+            "urlPath": "/",
+            "categoryId": null,
+            "title": "H-E-B",
+            "__typename": "CategoryBreadCrumb"
+          },
+          {
+            "urlPath": "/browse/shop",
+            "categoryId": "2864",
+            "title": "Shop",
+            "__typename": "CategoryBreadCrumb"
+          },
+          {
+            "urlPath": "/category/shop/fruit-vegetables/2864/490020",
+            "categoryId": "490020",
+            "title": "Fruit \u0026 vegetables",
+            "__typename": "CategoryBreadCrumb"
+          },
+          {
+            "urlPath": "/category/shop/fruit/490020/490082",
+            "categoryId": "490082",
+            "title": "Fruit",
+            "__typename": "CategoryBreadCrumb"
+          },
+          {
+            "urlPath": "/category/shop/melons/490082/490337",
+            "categoryId": "490337",
+            "title": "Melons",
+            "__typename": "CategoryBreadCrumb"
+          }
+        ],
+        "coupons": [],
+        "carouselImageUrls": [
+          "https://images.heb.com/is/image/HEBGrocery/001196328-1",
+          "https://images.heb.com/is/image/HEBGrocery/001196328-2"
+        ],
+        "bestAvailable": false,
+        "inAssortment": true,
+        "inventory": {
+          "inventoryState": "IN_STOCK",
+          "__typename": "Inventory"
+        },
+        "preparationInstructions": null,
+        "nutritionLabels": [],
+        "ingredientStatement": "Watermelon.",
+        "minimumOrderQuantity": 1,
+        "safetyWarning": "\u003cb\u003eSafe Handling:\u003c/b\u003e Perishable. Keep refrigerated.",
+        "isEbtSnapProduct": true,
+        "showCouponFlag": false,
+        "lifestyles": [
+          {
+            "formattedName": "SNAP EBT eligible",
+            "description": "SNAP EBT ELIGIBLE",
+            "imageUrl": "https://images.heb.com/is/image/HEBGrocery/snp-large/snipe-snap-ebt.jpg",
+            "__typename": "Lifestyle"
+          }
+        ],
+        "purchasePreferenceList": null,
+        "productImageUrls": [
+          {
+            "url": "https://images.heb.com/is/image/HEBGrocery/prd-small/001196328.jpg",
+            "size": "SMALL",
+            "__typename": "Image"
+          },
+          {
+            "url": "https://images.heb.com/is/image/HEBGrocery/prd-medium/001196328.jpg",
+            "size": "MEDIUM",
+            "__typename": "Image"
+          }
+        ],
+        "thumbnailImageUrls": [
+          {
+            "url": "https://images.heb.com/is/image/HEBGrocery/prd-thumbnail/001196328.jpg",
+            "size": "SMALL",
+            "__typename": "Image"
+          },
+          {
+            "url": "https://images.heb.com/is/image/HEBGrocery/prd-xlarge/001196328.jpg",
+            "size": "MEDIUM",
+            "__typename": "Image"
+          }
+        ],
+        "productLocation": {
+          "availability": "AVAILABLE",
+          "location": "In Produce on the Front Wall",
+          "__typename": "ProductLocation"
+        },
+        "store": {
+          "name": "Buda H-E-B",
+          "storeNumber": 477,
+          "latitude": 30.08788,
+          "longitude": -97.82147,
+          "address": {
+            "streetAddress": "15300 S IH-35",
+            "__typename": "PostalAddress"
+          },
+          "__typename": "Store"
+        },
+        "SKUs": [
+          {
+            "id": "23601800000",
+            "weightSelectionIncrements": [],
+            "contextPrices": [
+              {
+                "context": "ONLINE",
+                "isOnSale": false,
+                "isPriceCut": false,
+                "priceType": "EACH_WEIGHT",
+                "listPrice": {
+                  "unit": "each",
+                  "formattedAmount": "$5.06",
+                  "amount": 5.06,
+                  "__typename": "DisplayPrice"
+                },
+                "salePrice": {
+                  "unit": "each",
+                  "formattedAmount": "$5.06",
+                  "amount": 5.06,
+                  "__typename": "DisplayPrice"
+                },
+                "unitListPrice": {
+                  "unit": "lb",
+                  "formattedAmount": "$3.75",
+                  "amount": 3.75,
+                  "__typename": "DisplayPrice"
+                },
+                "unitSalePrice": {
+                  "unit": "lb",
+                  "formattedAmount": "$3.75",
+                  "amount": 3.75,
+                  "__typename": "DisplayPrice"
+                },
+                "__typename": "ItemPrice"
+              },
+              {
+                "context": "CURBSIDE",
+                "isOnSale": false,
+                "isPriceCut": false,
+                "priceType": "EACH_WEIGHT",
+                "listPrice": {
+                  "unit": "each",
+                  "formattedAmount": "$5.32",
+                  "amount": 5.32,
+                  "__typename": "DisplayPrice"
+                },
+                "salePrice": {
+                  "unit": "each",
+                  "formattedAmount": "$5.32",
+                  "amount": 5.32,
+                  "__typename": "DisplayPrice"
+                },
+                "unitListPrice": {
+                  "unit": "lb",
+                  "formattedAmount": "$3.94",
+                  "amount": 3.94,
+                  "__typename": "DisplayPrice"
+                },
+                "unitSalePrice": {
+                  "unit": "lb",
+                  "formattedAmount": "$3.94",
+                  "amount": 3.94,
+                  "__typename": "DisplayPrice"
+                },
+                "__typename": "ItemPrice"
+              }
+            ],
+            "productAvailability": [
+              "IN_STORE",
+              "CURBSIDE_DELIVERY",
+              "CURBSIDE_PICKUP"
+            ],
+            "twelveDigitUPC": "236018000002",
+            "customerFriendlySize": "Avg. 1.35 lbs",
+            "__typename": "SKU"
+          }
+        ],
+        "similarProducts": [
+          {
+            "id": "320934",
+            "storeId": 477,
+            "shoppingContext": null,
+            "displayName": "Fresh Seedless Watermelon",
+            "decodedDisplayName": "Fresh Seedless Watermelon",
+            "fullDisplayName": "Fresh Seedless Watermelon",
+            "fullCategoryHierarchy": "Fruit \u0026 vegetables/Fruit/Melons",
+            "minimumOrderQuantity": 1,
+            "maximumOrderQuantity": 20,
+            "bestAvailable": false,
+            "onAd": false,
+            "isNew": false,
+            "pricedByWeight": false,
+            "showCouponFlag": false,
+            "inAssortment": true,
+            "productLocation": {
+              "location": "In Produce on the Front Wall",
+              "__typename": "ProductLocation"
+            },
+            "pastPurchaseInfo": null,
+            "purchasePreferenceList": null,
+            "inventory": {
+              "inventoryState": "IN_STOCK",
+              "__typename": "Inventory"
+            },
+            "brand": {
+              "name": "Fresh",
+              "isOwnBrand": false,
+              "__typename": "Brand"
+            },
+            "productCategory": {
+              "id": "490020",
+              "name": "Fruit \u0026 vegetables",
+              "__typename": "ProductCategory"
+            },
+            "productImageUrls": [
+              {
+                "url": "https://images.heb.com/is/image/HEBGrocery/prd-small/000320934.jpg",
+                "size": "SMALL",
+                "__typename": "Image"
+              },
+              {
+                "url": "https://images.heb.com/is/image/HEBGrocery/prd-medium/000320934.jpg",
+                "size": "MEDIUM",
+                "__typename": "Image"
+              }
+            ],
+            "productPageURL": "https://www.heb.com/product-detail/fresh-seedless-watermelon/320934",
+            "SKUs": [
+              {
+                "id": "4032",
+                "weightSelectionIncrements": [],
+                "contextPrices": [
+                  {
+                    "context": "ONLINE",
+                    "isOnSale": true,
+                    "isPriceCut": false,
+                    "priceType": "EACH",
+                    "listPrice": {
+                      "unit": "each",
+                      "formattedAmount": "$5.58",
+                      "amount": 5.58,
+                      "__typename": "DisplayPrice"
+                    },
+                    "salePrice": {
+                      "unit": "each",
+                      "formattedAmount": "$3.97",
+                      "amount": 3.97,
+                      "__typename": "DisplayPrice"
+                    },
+                    "unitListPrice": {
+                      "unit": "each",
+                      "formattedAmount": "$5.58",
+                      "amount": 5.58,
+                      "__typename": "DisplayPrice"
+                    },
+                    "unitSalePrice": {
+                      "unit": "each",
+                      "formattedAmount": "$3.97",
+                      "amount": 3.97,
+                      "__typename": "DisplayPrice"
+                    },
+                    "__typename": "ItemPrice"
+                  },
+                  {
+                    "context": "CURBSIDE",
+                    "isOnSale": true,
+                    "isPriceCut": false,
+                    "priceType": "EACH",
+                    "listPrice": {
+                      "unit": "each",
+                      "formattedAmount": "$5.86",
+                      "amount": 5.86,
+                      "__typename": "DisplayPrice"
+                    },
+                    "salePrice": {
+                      "unit": "each",
+                      "formattedAmount": "$4.17",
+                      "amount": 4.17,
+                      "__typename": "DisplayPrice"
+                    },
+                    "unitListPrice": {
+                      "unit": "each",
+                      "formattedAmount": "$5.86",
+                      "amount": 5.86,
+                      "__typename": "DisplayPrice"
+                    },
+                    "unitSalePrice": {
+                      "unit": "each",
+                      "formattedAmount": "$4.17",
+                      "amount": 4.17,
+                      "__typename": "DisplayPrice"
+                    },
+                    "__typename": "ItemPrice"
+                  }
+                ],
+                "productAvailability": [
+                  "IN_STORE",
+                  "CURBSIDE_DELIVERY",
+                  "CURBSIDE_PICKUP"
+                ],
+                "customerFriendlySize": "Each",
+                "__typename": "SKU"
+              }
+            ],
+            "productPlacementContext": null,
+            "analyticsProductProperties": null,
+            "__typename": "Product"
+          },
+          {
+            "id": "583329",
+            "storeId": 477,
+            "shoppingContext": null,
+            "displayName": "Fresh Mini Personal Watermelon",
+            "decodedDisplayName": "Fresh Mini Personal Watermelon",
+            "fullDisplayName": "Fresh Mini Personal Watermelon",
+            "fullCategoryHierarchy": "Fruit \u0026 vegetables/Fruit/Melons",
+            "minimumOrderQuantity": 1,
+            "maximumOrderQuantity": 99,
+            "bestAvailable": false,
+            "onAd": false,
+            "isNew": false,
+            "pricedByWeight": false,
+            "showCouponFlag": false,
+            "inAssortment": true,
+            "productLocation": {
+              "location": "In Produce",
+              "__typename": "ProductLocation"
+            },
+            "pastPurchaseInfo": null,
+            "purchasePreferenceList": null,
+            "inventory": {
+              "inventoryState": "IN_STOCK",
+              "__typename": "Inventory"
+            },
+            "brand": {
+              "name": "Fresh",
+              "isOwnBrand": false,
+              "__typename": "Brand"
+            },
+            "productCategory": {
+              "id": "490020",
+              "name": "Fruit \u0026 vegetables",
+              "__typename": "ProductCategory"
+            },
+            "productImageUrls": [
+              {
+                "url": "https://images.heb.com/is/image/HEBGrocery/prd-small/000583329.jpg",
+                "size": "SMALL",
+                "__typename": "Image"
+              },
+              {
+                "url": "https://images.heb.com/is/image/HEBGrocery/prd-medium/000583329.jpg",
+                "size": "MEDIUM",
+                "__typename": "Image"
+              }
+            ],
+            "productPageURL": "https://www.heb.com/product-detail/fresh-mini-personal-watermelon/583329",
+            "SKUs": [
+              {
+                "id": "4321",
+                "weightSelectionIncrements": [],
+                "contextPrices": [
+                  {
+                    "context": "ONLINE",
+                    "isOnSale": false,
+                    "isPriceCut": false,
+                    "priceType": "EACH",
+                    "listPrice": {
+                      "unit": "each",
+                      "formattedAmount": "$3.87",
+                      "amount": 3.87,
+                      "__typename": "DisplayPrice"
+                    },
+                    "salePrice": {
+                      "unit": "each",
+                      "formattedAmount": "$3.87",
+                      "amount": 3.87,
+                      "__typename": "DisplayPrice"
+                    },
+                    "unitListPrice": {
+                      "unit": "each",
+                      "formattedAmount": "$3.87",
+                      "amount": 3.87,
+                      "__typename": "DisplayPrice"
+                    },
+                    "unitSalePrice": {
+                      "unit": "each",
+                      "formattedAmount": "$3.87",
+                      "amount": 3.87,
+                      "__typename": "DisplayPrice"
+                    },
+                    "__typename": "ItemPrice"
+                  },
+                  {
+                    "context": "CURBSIDE",
+                    "isOnSale": false,
+                    "isPriceCut": false,
+                    "priceType": "EACH",
+                    "listPrice": {
+                      "unit": "each",
+                      "formattedAmount": "$4.06",
+                      "amount": 4.06,
+                      "__typename": "DisplayPrice"
+                    },
+                    "salePrice": {
+                      "unit": "each",
+                      "formattedAmount": "$4.06",
+                      "amount": 4.06,
+                      "__typename": "DisplayPrice"
+                    },
+                    "unitListPrice": {
+                      "unit": "each",
+                      "formattedAmount": "$4.06",
+                      "amount": 4.06,
+                      "__typename": "DisplayPrice"
+                    },
+                    "unitSalePrice": {
+                      "unit": "each",
+                      "formattedAmount": "$4.06",
+                      "amount": 4.06,
+                      "__typename": "DisplayPrice"
+                    },
+                    "__typename": "ItemPrice"
+                  }
+                ],
+                "productAvailability": [
+                  "IN_STORE",
+                  "CURBSIDE_PICKUP",
+                  "CURBSIDE_DELIVERY"
+                ],
+                "customerFriendlySize": "Each",
+                "__typename": "SKU"
+              }
+            ],
+            "productPlacementContext": null,
+            "analyticsProductProperties": null,
+            "__typename": "Product"
+          }
+        ],
+        "availability": {
+          "schedule": null,
+          "unavailabilityReasons": [],
+          "__typename": "Availability"
+        },
+        "__typename": "Product"
+      },
+      "headerBanners": [
+        {
+          "destinationUrl": "https://www.heb.com/discover/credit",
+          "title": "Earn 5% Cash Back",
+          "subtitle": "On H‑E‑B Brands",
+          "logoImageAltText": "Banner promoting the H-E-B Credit Card",
+          "ctaText": "Learn more",
+          "context": {
+            "adId": "shotgun_1V9bvIrQPNglpyrg5S0x3WF68-sKCAoGMzIwOTM0EgIIARoLCPidx8YGEK7N3lgiAggB",
+            "trackingUrls": [
+              {
+                "eventType": "click",
+                "url": "https://www.heb.com/ads/citrus/v1/resource/second-c/shotgun_1V9bvIrQPNglpyrg5S0x3WF68-sKCAoGMzIwOTM0EgIIARoLCPidx8YGEK7N3lgiAggB?sessionId=%s\u0026event_ts=%t",
+                "__typename": "SponsoredTrackingUrl"
+              },
+              {
+                "eventType": "impression",
+                "url": "https://www.heb.com/ads/citrus/v1/resource/first-i/shotgun_1V9bvIrQPNglpyrg5S0x3WF68-sKCAoGMzIwOTM0EgIIARoLCPidx8YGEK7N3lgiAggB?sessionId=%s\u0026event_ts=%t",
+                "__typename": "SponsoredTrackingUrl"
+              }
+            ],
+            "__typename": "SponsoredEntityContext"
+          },
+          "mobileProperties": {
+            "logoImageUrl": "https://heb.flavedo.io/citrus/24b1282c-a24f-4fdb-8883-d150cafa700e",
+            "__typename": "PlatformSpecificSponsoredHeaderBannerProperties"
+          },
+          "analyticsComponentProperties": null,
+          "__typename": "SponsoredHeaderBanner"
+        }
+      ],
+      "_head": {
+        "pageTitle": "H-E-B Fresh Cut Seedless Watermelon - Large - Shop Melons at H-E-B",
+        "pageDescription": "Shop H-E-B Fresh Cut Seedless Watermelon - Large - compare prices, see product info \u0026 reviews, add to shopping list, or find in store. Many products available to buy online with hassle-free returns!",
+        "ogPageTitle": "H-E-B Fresh Cut Seedless Watermelon - Large - Shop Melons at H-E-B",
+        "ogPageDescription": "Shop H-E-B Fresh Cut Seedless Watermelon - Large - compare prices, see product info \u0026 reviews, add to shopping list, or find in store. Many products available to buy online with hassle-free returns!",
+        "pageCanonical": "/product-detail/h-e-b-fresh-cut-seedless-watermelon-large/1196328",
+        "imageUrl": "https://images.heb.com/is/image/HEBGrocery/001196328-1",
+        "prev": null,
+        "next": null
+      }
+    },
+    "__N_SSP": true
+  },
+  "page": "/product-detail/[productId]",
+  "query": { "productId": "1196328" },
+  "buildId": "a8b75ca9ea9d5f20c9415c820ee66d63ea4b7e27",
+  "assetPrefix": "https://cx.static.heb.com",
+  "runtimeConfig": {
+    "graphqlUrl": "/graphql",
+    "currentEnvironment": "production",
+    "origin": "https://www.heb.com",
+    "appName": "WebPlatform-Solar (Production)",
+    "rumServiceName": "solar",
+    "rumApplicationId": "72317737-f359-4067-b08c-98fff74f6b25",
+    "rumClientToken": "pub017be9213b97a6303e0ec1b812e13b67",
+    "enableRUM": true,
+    "ddEnv": "prod",
+    "sessionSampleRate": 100,
+    "version": "a8b75ca9ea9d5f20c9415c820ee66d63ea4b7e27",
+    "cdnURL": "https://cx.static.heb.com",
+    "googleMapsKey": "AIzaSyAcEXE47R7PrFAZSAZOsQoNfaV6_fK9GGc"
+  },
+  "isFallback": false,
+  "isExperimentalCompile": false,
+  "dynamicIds": [64194],
+  "gssp": true,
+  "appGip": true,
+  "scriptLoader": [
+    {
+      "id": "gtm-script",
+      "strategy": "afterInteractive",
+      "children": "(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\nnew Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\nj=d.createElement(s),dl=l!='dataLayer'?'\u0026l='+l:'';j.async=true;j.src=\n'https://www.googletagmanager.com/gtm.js?id='+i+dl+'';f.parentNode.insertBefore(j,f);\n})(window,document,'script','dataLayer','GTM-MV693B9');"
+    }
+  ]
+}

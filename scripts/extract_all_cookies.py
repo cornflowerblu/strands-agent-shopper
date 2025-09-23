@@ -1,0 +1,14 @@
+{
+  "domain": "www.heb.com",
+  "timestamp": "2025-09-23T04:18:22.911Z",
+  "requiredCookies": {},
+  "optionalCookies": {
+    "_ga": "GA1.1.1979252474.1758561300"
+  },
+  "missingRequired": [
+    "HEB_AMP_DEVICE_ID",
+    "sst",
+    "JSESSIONID"
+  ],
+  "rawCookieString": "AMP_MKTG_760524e2ba=JTdCJTdE; _ga=GA1.1.1979252474.1758561300; incap_ses_517_2302070=b6L2Wo2aqWSD2z42MMEsB1kb0mgAAAAAt9A1oPXjJKiCCM/zi8Dpgw==; reese84=3:2KYs/gp7kO85wF7RwmUBzg==:qCl2M3tDpw18b0Xm+twRA9WvpxAVHcsXhDM5MQ3oseCGKfSWmoPgzB2W9xaMkay+2ztnlAukpBJUdzRyk0qCNdzCM2k52VgYDgyJwNXHW5lRMApA7hgJgN31yPEXya9Sxx/YH/d5fm+vHZFSpcjysXKdYVbZYv8qL8qRwOKptKF/WJc1FWhLYIVrZ5P/8WsyjTOKfdISBwGNFGw7Ody0SDG41qCR3CQAYXFKkj2cJCPrsUqLodpsMUBo9U93M7mbLvUMjVsPPG2kzxej9t8KmLoXiH4n+XS9s2FmhtmKL1XKY25I+dovqKibKGjEEZgGu9Re8AJvYZ11DgVaPTctkSjW9ylx8qZMfFFIHxnkdi8F0AY3Us5uH/PLY3CQZs8Ggo9z+3smX6p/tBxjjjByF/ZcYZ9XJFcEnqkArTJzpNfGEbXeBn7eqGrQ0Dszi7e3N/wxtEiiUDt5qypIsDfYwghWppo7OqfgfapY1X5MNEQiRVknyeOxGfKu2wSOaasq7Bv6bmTBnBx4fU6QsyvSOg==:KEwk4LKegj1XBFScmskiD9nwW6QfRdM2s1dZzLc87W8=; AWSALB=G3DCLXr/N8YUGg1sXUsQG7NEXHvriKtlF1xRAEeiqniw/a60gzHGHjkdin5MbW7wGCJeJG+usixlWUACXCaBLnnNAGR4SNRoW1N0QGDPHwYGcZitVJJCbPdxqr2J; _ga_WKSH6HYPT4=GS2.1.s1758600930$o5$g1$t1758600931$j59$l0$h0; OptanonConsent=isGpcEnabled=0&datestamp=Mon+Sep+22+2025+23%3A15%3A31+GMT-0500+(Central+Daylight+Time)&version=202405.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=d4a64c56-d0e8-4199-83e1-f4951f40e628&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0004%3A0&AwaitingReconsent=false; AMP_760524e2ba=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJoLWE0OTE4YWY5LWUxOTAtNDEzOS1iMjk0LTVjNmYwMDdmNzZiYiUyMiUyQyUyMnVzZXJJZCUyMiUzQSUyMjE1MTI0NDg2MTI1NjQ0MTA3OTc5NDM2MTA5JTIyJTJDJTIyc2Vzc2lvbklkJTIyJTNBMTc1ODYwMDkzMDgzMyUyQyUyMm9wdE91dCUyMiUzQWZhbHNlJTJDJTIybGFzdEV2ZW50VGltZSUyMiUzQTE3NTg2MDA5MzE5NDklMkMlMjJsYXN0RXZlbnRJZCUyMiUzQTk3MSUyQyUyMnBhZ2VDb3VudGVyJTIyJTNBMCU3RA=="
+}

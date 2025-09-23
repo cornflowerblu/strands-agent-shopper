@@ -1,0 +1,10 @@
+{
+  "operationName": "cartEstimated",
+  "variables": { "userIsLoggedIn": true },
+  "extensions": {
+    "persistedQuery": {
+      "version": 1,
+      "sha256Hash": "3520fb627eee75bb3af95250b9617da9276c2b5ba474259a6e6677db83bb93f0"
+    }
+  }
+}

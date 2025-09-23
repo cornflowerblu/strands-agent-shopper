@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <style>
+        body {
+            width: 300px;
+            padding: 15px;
+            font-family: Arial, sans-serif;
+        }
+        
+        .header {
+            background: #e60012;
+            color: white;
+            padding: 10px;
+            margin: -15px -15px 15px -15px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .test-button {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        
+        .safe { background: #28a745; color: white; }
+        .warning { background: #ffc107; color: black; }
+        .danger { background: #dc3545; color: white; }
+        
+        .results {
+            background: #f8f9fa;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            font-size: 12px;
+            max-height: 150px;
+            overflow-y: auto;
+        }
+        
+        .status {
+            font-size: 11px;
+            color: #666;
+            text-align: center;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        🛒 HEB Shopping Agent
+    </div>
+    
+    <button id="test-cart" class="test-button safe">
+        📊 Test Cart Summary
+    </button>
+    
+    <button id="test-navigation" class="test-button safe">
+        🧭 Test Navigation
+    </button>
+    
+    <button id="find-products" class="test-button warning">
+        🔍 Find Products on Page
+    </button>
+    
+    <div id="product-list" style="display: none; margin: 10px 0;">
+        <select id="product-select" style="width: 100%; padding: 5px; margin-bottom: 5px;">
+            <option value="">Select a product...</option>
+        </select>
+        <button id="add-selected-product" class="test-button danger" style="font-size: 12px;">
+            🛒 Add Selected to Cart
+        </button>
+    </div>
+    
+    <button id="smart-add-cart" class="test-button danger">
+        🧠 Smart Add Current Product
+    </button>
+    
+    <button id="test-add-cart" class="test-button danger">
+        ⚠️ Add Test Item (Known ID)
+    </button>
+    
+    <div class="results" id="results">
+        Click a button to test functionality...
+    </div>
+    
+    <div class="status">
+        Make sure you're on HEB.com and logged in
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
